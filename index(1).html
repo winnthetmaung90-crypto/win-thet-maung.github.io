@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Mr. Win Thet Maung — EHS/HSE Manager and EHS Leader with 10+ years of experience in manufacturing, industrial safety, construction, logistics, port operations and high-risk operations.">
+<title>Win Thet Maung | EHS / HSE Manager</title>
+<style>
+:root{
+  --blue:#005bac; --blue2:#073b73; --orange:#f58220; --ink:#122033;
+  --muted:#607086; --light:#f4f8fc; --white:#fff; --line:#dfe8f1;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,Segoe UI,Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.65}
+a{text-decoration:none;color:inherit}
+.container{width:min(1160px,92%);margin:auto}
+.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav-inner{height:72px;display:flex;align-items:center;justify-content:space-between}
+.brand{font-weight:800;color:var(--blue);letter-spacing:.3px}
+.brand span{color:var(--orange)}
+.nav-links{display:flex;gap:24px;font-size:14px;color:#4b5d73}
+.nav-links a:hover{color:var(--blue)}
+.hero{position:relative;overflow:hidden;background:linear-gradient(135deg,#f7fbff 0%,#eef6ff 58%,#fff 100%);padding:92px 0 78px}
+.hero:after{content:"";position:absolute;width:420px;height:420px;border-radius:50%;right:-170px;top:-160px;background:rgba(0,91,172,.08)}
+.hero-grid{display:grid;grid-template-columns:1.4fr .6fr;gap:55px;align-items:center;position:relative;z-index:1}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;background:#e6f1fc;color:var(--blue);padding:7px 13px;border-radius:999px;font-weight:700;font-size:12px;text-transform:uppercase;letter-spacing:1px}
+.eyebrow i{width:8px;height:8px;border-radius:50%;background:#18a957}
+h1{font-size:clamp(42px,6vw,72px);line-height:1.02;margin:20px 0 16px;letter-spacing:-2.5px}
+.hero h2{font-size:clamp(19px,2.5vw,28px);color:var(--blue2);margin-bottom:20px}
+.hero p{font-size:17px;color:var(--muted);max-width:760px}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 18px;border-radius:10px;font-weight:750;font-size:14px;border:1px solid var(--line);background:#fff;box-shadow:0 6px 20px rgba(20,50,80,.06);transition:.2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 25px rgba(20,50,80,.11)}
+.btn.primary{background:var(--blue);color:#fff;border-color:var(--blue)}
+.btn.orange{background:var(--orange);color:#fff;border-color:var(--orange)}
+.btn.dark{background:var(--ink);color:#fff;border-color:var(--ink)}
+.profile-card{background:#fff;border:1px solid var(--line);border-radius:24px;padding:28px;box-shadow:0 18px 55px rgba(28,70,110,.10)}
+.initials{height:150px;width:150px;margin:auto;border-radius:28px;background:linear-gradient(145deg,var(--blue),var(--blue2));color:#fff;display:grid;place-items:center;font-size:52px;font-weight:850;letter-spacing:-2px}
+.profile-card h3{text-align:center;margin-top:20px}
+.profile-card p{text-align:center;color:var(--muted);font-size:13px;margin-top:5px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:24px}
+.stat{background:var(--light);padding:16px;border-radius:14px;text-align:center}
+.stat strong{display:block;font-size:24px;color:var(--blue)}
+.stat span{font-size:11px;color:var(--muted);font-weight:650}
+section{padding:82px 0}
+.section-head{max-width:760px;margin-bottom:35px}
+.kicker{color:var(--orange);font-size:12px;font-weight:850;letter-spacing:1.5px;text-transform:uppercase}
+h2.section-title{font-size:38px;line-height:1.15;margin-top:8px}
+.section-head p{color:var(--muted);margin-top:10px}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.panel{border:1px solid var(--line);border-radius:20px;padding:28px;background:#fff}
+.panel.soft{background:var(--light)}
+.panel h3{margin-bottom:12px;color:var(--blue2)}
+.check-list{list-style:none;display:grid;gap:10px}
+.check-list li:before{content:"✓";color:var(--orange);font-weight:900;margin-right:10px}
+.skills{background:var(--light)}
+.skill-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.skill{background:#fff;border:1px solid var(--line);padding:22px;border-radius:18px}
+.skill h3{font-size:16px;color:var(--blue);margin-bottom:9px}
+.skill p{color:var(--muted);font-size:14px}
+.timeline{position:relative;margin-left:10px;border-left:2px solid #cfe0ef;padding-left:30px;display:grid;gap:26px}
+.job{position:relative;background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px;box-shadow:0 7px 25px rgba(20,50,80,.04)}
+.job:before{content:"";position:absolute;left:-40px;top:28px;width:16px;height:16px;border-radius:50%;background:var(--orange);border:4px solid #fff;box-shadow:0 0 0 2px #cfe0ef}
+.job .date{font-size:12px;color:var(--orange);font-weight:800;text-transform:uppercase;letter-spacing:.8px}
+.job h3{margin:5px 0 3px;color:var(--blue2)}
+.job .company{font-weight:700;color:#4c6077}
+.job ul{margin:12px 0 0 18px;color:var(--muted);font-size:14px}
+.certs{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.cert{border:1px solid var(--line);border-radius:16px;padding:20px;background:#fff}
+.cert strong{display:block;color:var(--blue2)}
+.cert span{font-size:13px;color:var(--muted)}
+.industry-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.industry{padding:20px;border-radius:16px;background:var(--light);border:1px solid var(--line);font-weight:750;color:#30465e}
+.contact{background:linear-gradient(135deg,var(--blue2),var(--blue));color:#fff}
+.contact .section-head p{color:#d9e8f7}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start}
+.contact-card{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);padding:25px;border-radius:18px}
+.contact-item{padding:13px 0;border-bottom:1px solid rgba(255,255,255,.15)}
+.contact-item:last-child{border-bottom:0}
+.contact-item small{display:block;color:#b9d0e6;text-transform:uppercase;letter-spacing:1px;font-size:10px;font-weight:800}
+.contact-item a{font-weight:650}
+.contact .btn{border:0}
+footer{padding:28px 0;text-align:center;color:#718197;font-size:12px}
+@media(max-width:850px){
+ .hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}
+ .skill-grid{grid-template-columns:1fr 1fr}
+ .industry-grid{grid-template-columns:1fr 1fr}
+ .nav-links{display:none}
+ .hero{padding-top:60px}
+}
+@media(max-width:560px){
+ .skill-grid,.certs,.industry-grid{grid-template-columns:1fr}
+ h2.section-title{font-size:31px}
+ .actions .btn{width:100%}
+ .stats{gap:8px}
+ .stat{padding:12px 5px}
+}
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="container nav-inner">
+    <div class="brand">WIN <span>THET MAUNG</span></div>
+    <div class="nav-links">
+      <a href="#about">About</a><a href="#expertise">Expertise</a><a href="#experience">Experience</a>
+      <a href="#certifications">Certifications</a><a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="container hero-grid">
+    <div>
+      <div class="eyebrow"><i></i> EHS / HSE Leadership</div>
+      <h1>Win Thet Maung</h1>
+      <h2>EHS / HSE Manager · EHS Leader · IMS Coordinator</h2>
+      <p>Results-driven EHS/HSE professional with 10+ years of progressive experience across manufacturing, construction, logistics, port operations and high-hazard environments. Currently leading multi-facility EHS governance at Wilmar Myanmar across port terminals, edible oil processing, Rice Bran Oil extraction, tank farms, mills, warehouses and husk-fired power plants.</p>
+      <div class="actions">
+        <a class="btn primary" href="Win_Thet_Maung_EHS_Resume.pdf" download>↓ &nbsp;Download Resume</a>
+        <a class="btn orange" href="#contact">Contact Me</a>
+        <a class="btn dark" href="https://www.linkedin.com/in/winn-thet-maung-676ab5331/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="https://wa.me/959254360518" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="btn" href="mailto:winnthetmaung90@gmail.com">Email</a>
+      </div>
+    </div>
+    <div class="profile-card">
+      <div class="initials">WTM</div>
+      <h3>EHS / HSE Manager</h3>
+      <p>Strategic EHS Management · Process Safety · High-Risk Operations</p>
+      <div class="stats">
+        <div class="stat"><strong>10+</strong><span>Years Experience</span></div>
+        <div class="stat"><strong>ISO</strong><span>45001 / 14001</span></div>
+        <div class="stat"><strong>HSE</strong><span>Leadership</span></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section id="about">
+  <div class="container">
+    <div class="section-head"><div class="kicker">Professional Profile</div><h2 class="section-title">Safety leadership built for complex operations.</h2><p>Focused on practical risk control, compliance, operational discipline and a strong safety culture.</p></div>
+    <div class="about-grid">
+      <div class="panel soft">
+        <h3>What I Bring</h3>
+        <ul class="check-list">
+          <li>Multi-facility EHS governance and leadership</li>
+          <li>ISO 45001 & ISO 14001 management systems</li>
+          <li>Process Safety Management and high-hazard controls</li>
+          <li>PTW, LOTO, confined space and high-risk work</li>
+          <li>Emergency preparedness and incident investigation</li>
+          <li>Contractor EHS and operational safety assurance</li>
+        </ul>
+      </div>
+      <div class="panel">
+        <h3>Target Roles</h3>
+        <p>EHS Manager · HSE Manager · EHS Lead · Senior HSE Manager · QHSE Manager · HSE Superintendent</p>
+        <br>
+        <h3>Professional Focus</h3>
+        <p>Strategic EHS Management · Zero-Incident Culture · High-Risk Operations · Process Safety · Environmental Sustainability · Safety Leadership</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="expertise" class="skills">
+  <div class="container">
+    <div class="section-head"><div class="kicker">Core Capability</div><h2 class="section-title">EHS & technical expertise</h2></div>
+    <div class="skill-grid">
+      <div class="skill"><h3>EHS Management</h3><p>ISO 45001 · ISO 14001 · IMS · EHS Auditing · Legal Compliance · Risk Management</p></div>
+      <div class="skill"><h3>Process & Industrial Safety</h3><p>PSM · HAZOP · Boiler & Steam Safety · Steam Turbines · Power Generation · Machinery · HV Electrical Safety</p></div>
+      <div class="skill"><h3>High-Risk Work</h3><p>PTW · LOTO · Work at Height · Confined Space · Hot Work · Lifting · Excavation · Heavy Equipment</p></div>
+      <div class="skill"><h3>Operations & Logistics</h3><p>Port Operations · Tank Farms · Bulk Warehouses · Grain Silos · Forklifts · Cranes · Oil Processing · Rice/Flour Mills</p></div>
+      <div class="skill"><h3>Leadership</h3><p>HOP · Safety Leadership · BBS · Contractor EHS · Training · Emergency Response · Incident Investigation</p></div>
+      <div class="skill"><h3>Life-Saving Controls</h3><p>SIF-Potential controls · Life-Saving Rules · High-risk inspections · Corrective and preventive actions</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="container">
+    <div class="section-head"><div class="kicker">Career Journey</div><h2 class="section-title">Professional experience</h2></div>
+    <div class="timeline">
+      <article class="job"><div class="date">Oct 2022 – Present · Yangon</div><h3>Environmental Health & Safety Leader (Section Head)</h3><div class="company">Wilmar Myanmar Limited · Thilawa Port Development Zone</div><ul><li>Lead multi-facility EHS governance across international port terminals, logistics, edible oil processing, Rice Bran Oil extraction, tank farms, flour/rice mills, bulk warehouses and husk-fired power plants.</li><li>Lead implementation, monitoring and auditing of ISO 45001 and ISO 14001.</li><li>Manage high-risk controls for boilers, steam turbines, HV electrical distribution, power generation and solvent extraction.</li><li>Lead emergency preparedness, joint drills, contractor EHS, PTW audits and high-risk work inspections.</li></ul></article>
+      <article class="job"><div class="date">Dec 2020 – Sep 2022 · Yangon</div><h3>Senior HSSE Officer</h3><div class="company">Shwe Taung Group · Myanmar-Japan Railway International Improvement Project</div><ul><li>Enforced Safe Systems of Work, JSA and Permit-to-Work requirements across high-risk railway construction activities.</li><li>Managed subcontractor compliance for excavation, concrete works and scaffolding.</li><li>Prepared weekly/monthly HSSE performance reports for project leadership, international clients, contractors and consultants.</li></ul></article>
+      <article class="job"><div class="date">Aug 2018 – Sep 2020 · Thilawa SEZ</div><h3>Safety Officer</h3><div class="company">Fujita Myanmar Co., Ltd.</div><ul><li>Managed site safety for major civil and industrial construction projects.</li><li>Conducted inspections and risk controls for scaffolding, deep excavation and heavy crane lifting.</li><li>Delivered inductions and toolbox talks aligned with ISO 45001 and Toyota safety standards.</li></ul></article>
+      <article class="job"><div class="date">Feb 2016 – Sep 2018 · Yangon</div><h3>Safety & Health Officer</h3><div class="company">BYMA Myanmar Co., Ltd. (Bouygues Bâtiment International) · Yoma Central</div><ul><li>Managed high-rise construction, demolition and heritage preservation safety activities.</li><li>Led machinery safety inspections, pre-use equipment checks and CAPA tracking.</li></ul></article>
+      <article class="job"><div class="date">Jan 2015 – Jan 2016 · Yangon</div><h3>Safety Supervisor</h3><div class="company">Crown Advanced Construction Co., Ltd. · Nga Moe Yeik Bridge Project</div><ul><li>Managed safety controls for deep foundation excavation, bridge construction and public waterway navigation.</li></ul></article>
+      <article class="job"><div class="date">Apr 2012 – Apr 2014 · Ras Laffan Industrial City</div><h3>Food Safety Associate & Assistant Hygienist</h3><div class="company">Shaqab Abela Catering Services · Barzan Onshore Project</div><ul><li>Supported food safety, workplace hygiene and occupational health requirements under Qatar Oil & Gas safety regulations.</li><li>Conducted hygiene audits, fire safety checks and emergency response drills.</li></ul></article>
+    </div>
+  </div>
+</section>
+
+<section id="certifications" class="skills">
+  <div class="container">
+    <div class="section-head"><div class="kicker">Credentials</div><h2 class="section-title">Education & certifications</h2></div>
+    <div class="certs">
+      <div class="cert"><strong>ISO 45001 & ISO 14001 Lead Auditor</strong><span>SGS Malaysia · 2025</span></div>
+      <div class="cert"><strong>NEBOSH International General Certificate (IGC)</strong><span>UK · 2024</span></div>
+      <div class="cert"><strong>IOSH Managing Safely</strong><span>UK · 2026</span></div>
+      <div class="cert"><strong>Process Safety Management</strong><span>NEBOSH UK · Ongoing</span></div>
+      <div class="cert"><strong>Diploma in Occupational Health & Safety</strong><span>Alison UK · 2024</span></div>
+      <div class="cert"><strong>Mini MBA – Operations & Project Management</strong><span>Lincoln University College, Malaysia · 2025</span></div>
+      <div class="cert"><strong>B.A. – English Literature</strong><span>Taungoo University, Myanmar · 2015</span></div>
+      <div class="cert"><strong>Global EHS Learning & Development</strong><span>Wilmar · 2023–Present</span></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="section-head"><div class="kicker">Industry Exposure</div><h2 class="section-title">Operational environments</h2></div>
+    <div class="industry-grid">
+      <div class="industry">International Port Terminals</div><div class="industry">Edible Oil Processing</div>
+      <div class="industry">Rice Bran Oil Extraction</div><div class="industry">Tank Farms</div>
+      <div class="industry">Rice & Flour Mills</div><div class="industry">Bulk Warehouses</div>
+      <div class="industry">Grain Silos</div><div class="industry">Husk-Fired Power Plants</div>
+      <div class="industry">Industrial Construction</div><div class="industry">Railway Construction</div>
+      <div class="industry">High-Rise Construction</div><div class="industry">Food Safety & Hygiene</div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="container">
+    <div class="section-head"><div class="kicker">Let's Connect</div><h2 class="section-title">Ready for the next EHS leadership opportunity.</h2><p>For recruitment, professional opportunities or EHS leadership discussions, please use the contact options below.</p></div>
+    <div class="contact-grid">
+      <div class="contact-card">
+        <div class="contact-item"><small>Email</small><a href="mailto:winnthetmaung90@gmail.com">winnthetmaung90@gmail.com</a></div>
+        <div class="contact-item"><small>Phone / WhatsApp</small><a href="https://wa.me/959254360518" target="_blank" rel="noopener">+95 9 254 360 518</a></div>
+        <div class="contact-item"><small>Location</small><span>Yangon, Myanmar</span></div>
+        <div class="contact-item"><small>Languages</small><span>English — Professional Working Proficiency · Burmese — Native</span></div>
+      </div>
+      <div class="contact-card">
+        <h3>Recruiter Quick Actions</h3>
+        <div class="actions">
+          <a class="btn orange" href="mailto:winnthetmaung90@gmail.com?subject=EHS%20Career%20Opportunity">Email Me</a>
+          <a class="btn" href="https://wa.me/959254360518" target="_blank" rel="noopener">WhatsApp</a>
+          <a class="btn" href="https://www.linkedin.com/in/winn-thet-maung-676ab5331/" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn" href="Win_Thet_Maung_EHS_Resume.pdf" download>Download Resume</a>
+        </div>
+        <p style="margin-top:18px;color:#cfe0ef;font-size:12px">LinkedIn button is ready for your profile URL. Replace the current link with your personal LinkedIn address before publishing.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>© 2026 Win Thet Maung · EHS / HSE Manager · Professional Portfolio</footer>
+</body>
+</html>
